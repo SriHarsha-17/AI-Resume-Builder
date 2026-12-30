@@ -54,3 +54,6 @@ Download option
 
 # clone project
 # run:  pip install -r requirements.txt
+
+# run server
+uvicorn app:app --reload
